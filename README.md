@@ -6,10 +6,10 @@ A Lab for Securities Investment and Transaction — 证券投资、股票交易�
 
 ## 结构
 
-- `method/` — 方法论：纲目（投资哲学、资产配置、风险管理）与工具（估值方法、指标体系）
-- `etf/` — ETF 专题：体系构建、宽基/行业/黄金、指标落地
+- `Methodologies/` — 方法论：纲目与工具
+- `etf/` — ETF 专题：体系构建、宽基/行业/黄金、指标落地；`templates/` 记分卡模板、`reports/` 档案报告
 - `stock/` — 个股专题：选股标准、公司研习、持仓跟踪
-- `research/` — 行业与宏观研究
+- `research/` — 行业与宏观研究；`market-briefing/` 市场简报存档
 - `journal/` — 交易日志：每笔交易的理由、仓位、结果
 - `review/` — 复盘：月度/季度检讨，决策质量评估
 - `data/` — 数据与回测：脚本与结果
