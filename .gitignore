@@ -1,0 +1,10 @@
+# 本地数据与回测产物，不入仓
+data/
+*.parquet
+
+# 密钥与环境
+.env
+
+# Python 缓存与虚拟环境
+__pycache__/
+.venv/
