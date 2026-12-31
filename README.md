@@ -2,6 +2,8 @@
 
 A Lab for Securities Investment and Transaction — 证券投资、股票交易研习社。
 
+本仓库用来记录 ETF 分析框架和投研实验。
+
 ## 结构
 
 - `method/` — 方法论：纲目（投资哲学、资产配置、风险管理）与工具（估值方法、指标体系）
@@ -16,3 +18,7 @@ A Lab for Securities Investment and Transaction — 证券投资、股票交易�
 
 - 先立方法，后谈标的；先记理由，后看结果。
 - 每笔交易留痕，定期复盘，决策质量与盈亏分开评估。
+
+---
+
+仅作个人投研框架与回测记录，不构成投资建议。
